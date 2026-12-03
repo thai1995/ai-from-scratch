@@ -6,6 +6,14 @@ name = "pypi"
 [packages]
 openai = "*"
 dotenv = "*"
+tiktoken = "*"
+transformers = "*"
+torch = "*"
+sentence-transformers = "*"
+langchain-text-splitters = "*"
+pypdf = "*"
+langchain-huggingface = "*"
+langchain-chroma = "*"
 
 [dev-packages]
 
